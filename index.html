@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meridian Dental Studio — Bespoke Cosmetic & Restorative Care</title>
+  <meta name="description" content="Meridian Dental Studio brings quiet luxury, judgment-free comfort, and surgical precision to preventive, cosmetic, and restorative dentistry.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Signature Meridian Vertical Scroll Line -->
+  <div class="meridian-line-container" aria-hidden="true">
+    <div class="meridian-line-fill" id="meridianFill"></div>
+    <div class="meridian-line-node" id="meridianNode"></div>
+  </div>
+
+  <!-- Fixed Navigation Header -->
+  <header class="header-nav" id="mainHeader">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" id="navLogo">
+        <div class="brand-logo-mark"></div>
+        <span class="brand-name">Meridian</span>
+        <span class="brand-tag">Dental Studio</span>
+      </a>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#services" class="nav-link" id="linkServices">Services</a></li>
+        <li><a href="#philosophy" class="nav-link" id="linkPhilosophy">Philosophy</a></li>
+        <li><a href="#comfort" class="nav-link" id="linkComfort">Comfort Protocol</a></li>
+        <li><a href="#stories" class="nav-link" id="linkStories">Stories</a></li>
+        <li><a href="#booking" class="nav-link" id="linkContact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+18005550192" class="phone-link" id="navPhone">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(800) 555-0192</span>
+        </a>
+        <a href="#booking" class="btn btn-gold" id="navCta">Book Appointment</a>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-up">
+          <div class="eyebrow">Judgment-Free Care • San Francisco</div>
+          <h1 class="heading-xl hero-title">Restoring the <em>quiet art</em> of dental care.</h1>
+          <p class="lead-text hero-description">
+            Experience biomimetic restoration, gentle preventive care, and bespoke cosmetic dentistry in a sensory sanctuary designed to dissolve clinical anxiety.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-gold" id="heroPrimaryCta">
+              <span>Book Appointment</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#services" class="btn btn-outline" id="heroSecondaryCta">Explore Treatments</a>
+          </div>
+
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">Years of Mastery</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.9 / 5</span>
+              <span class="stat-label">Patient Rating</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Judgment-Free</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-up" style="animation-delay: 200ms;">
+          <div class="hero-image-wrapper">
+            <img src="images/hero.jpg" alt="Meridian Dental Studio Sanctuary Lounge" class="hero-image">
+            <div class="hero-badge-overlay">
+              <div class="hero-badge-title">Sensory Suite</div>
+              <div class="hero-badge-sub">Designed for acoustic peace and natural sunlight.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Accreditation Bar -->
+    <section class="trust-bar" id="trust">
+      <div class="container trust-flex">
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>American Academy of Cosmetic Dentistry</span>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          <span>100% Empathetic Comfort Guarantee</span>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>2,500+ Smile Transformations</span>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span>Biomimetic Minimally-Invasive Standards</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section — Alternating Editorial Rows -->
+    <section class="section-padding" id="services">
+      <div class="container">
+        <div class="services-header reveal-up">
+          <div class="eyebrow">Curated Pillars</div>
+          <h2 class="heading-lg">Comprehensive oral care, elevated by restraint.</h2>
+          <p class="lead-text" style="margin-top: 1rem;">
+            Each procedure is executed with microscopic precision, aiming to preserve natural tooth structure while enhancing facial harmony.
+          </p>
+        </div>
+
+        <div class="services-list">
+          <!-- Service Row 1 -->
+          <div class="service-row reveal-up" id="serviceRow1">
+            <div class="service-row-summary" onclick="toggleService('serviceRow1')">
+              <span class="service-num">01</span>
+              <h3 class="service-title">Preventive & Longevity Care</h3>
+              <p class="service-desc-brief">Proactive oral wellness, digital diagnostics, and gentle air-polishing protocol.</p>
+              <div class="service-toggle-icon" id="toggleIcon1">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+            </div>
+            <div class="service-row-details">
+              <div class="service-details-inner">
+                <div>
+                  <p class="lead-text" style="font-size: 1rem;">
+                    Preventive dentistry should be an uplifting routine, not a chore. We use ultra-gentle air-polishing technology that removes stains without abrasive scraping, combined with low-radiation 3D digital imaging.
+                  </p>
+                  <ul class="service-features-list">
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Airflow® Guided Biofilm Therapy</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>3D Digital Cavity & Micro-Fracture Scanning</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Salivary Diagnostics & Biomimetic Protection</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Comprehensive Periodontal Health Protocol</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="service-detail-cta">
+                  <span style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 0.5rem;">Recommended Frequency</span>
+                  <strong style="font-size: 1.1rem; color: var(--text-ink); margin-bottom: 1.5rem;">Every 6 Months</strong>
+                  <a href="#booking" class="btn btn-sage" onclick="selectBookingService('Preventive Care')">Book Preventive Care</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Row 2 -->
+          <div class="service-row reveal-up" id="serviceRow2">
+            <div class="service-row-summary" onclick="toggleService('serviceRow2')">
+              <span class="service-num">02</span>
+              <h3 class="service-title">Cosmetic & Restorative Artistry</h3>
+              <p class="service-desc-brief">Bespoke porcelain veneers, biomimetic crowns, and invisible teeth alignment.</p>
+              <div class="service-toggle-icon" id="toggleIcon2">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+            </div>
+            <div class="service-row-details">
+              <div class="service-details-inner">
+                <div>
+                  <p class="lead-text" style="font-size: 1rem;">
+                    Natural aesthetics above artificial perfection. Our hand-crafted porcelain restorations replicate the translucency, enamel micro-texture, and light reflection of pristine natural teeth.
+                  </p>
+                  <ul class="service-features-list">
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Hand-Layered Feldspathic Veneers</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Invisalign® Clear Orthodontic Alignment</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Biomimetic Composite Tooth Restorations</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>In-Studio Professional Laser Whitening</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="service-detail-cta">
+                  <span style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 0.5rem;">Consultation Includes</span>
+                  <strong style="font-size: 1.1rem; color: var(--text-ink); margin-bottom: 1.5rem;">3D Digital Smile Preview</strong>
+                  <a href="#booking" class="btn btn-gold" onclick="selectBookingService('Cosmetic Consultation')">Schedule Cosmetic Consultation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Row 3 -->
+          <div class="service-row reveal-up" id="serviceRow3">
+            <div class="service-row-summary" onclick="toggleService('serviceRow3')">
+              <span class="service-num">03</span>
+              <h3 class="service-title">Sensory & Anxiety-Free Dentistry</h3>
+              <p class="service-desc-brief">Quiet acoustic suites, tailored sedation, and a compassionate, zero-judgment philosophy.</p>
+              <div class="service-toggle-icon" id="toggleIcon3">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </div>
+            </div>
+            <div class="service-row-details">
+              <div class="service-details-inner">
+                <div>
+                  <p class="lead-text" style="font-size: 1rem;">
+                    Dental anxiety is completely valid, and we treat it with absolute respect. Whether it has been 6 months or 15 years since your last visit, our team offers gentle pacing, nitrous oxide, and complete control over your treatment flow.
+                  </p>
+                  <ul class="service-features-list">
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>100% Judgment-Free Intake Assessment</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Noise-Canceling Audio Headphones & Media</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>Nitrous Oxide & Oral Conscious Sedation</span>
+                    </li>
+                    <li class="service-feature-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                      <span>'Stop-Hand' Signal & Patient-Controlled Pacing</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="service-detail-cta">
+                  <span style="font-size: 0.85rem; color: var(--text-light); margin-bottom: 0.5rem;">Care Approach</span>
+                  <strong style="font-size: 1.1rem; color: var(--text-ink); margin-bottom: 1.5rem;">Gentle & Transparent</strong>
+                  <a href="#booking" class="btn btn-sage" onclick="selectBookingService('Anxiety-Free Consultation')">Book Comfort Consultation</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy & Practitioner Profile Section -->
+    <section class="section-padding philosophy-section" id="philosophy">
+      <div class="container philosophy-grid">
+        <div class="philosophy-portrait-wrap reveal-up">
+          <img src="images/doctor.jpg" alt="Dr. Elena Vance, Lead Cosmetic & Restorative Dentist" class="philosophy-portrait">
+        </div>
+
+        <div class="reveal-up" style="animation-delay: 200ms;">
+          <div class="philosophy-quote-mark">“</div>
+          <blockquote class="philosophy-quote">
+            We believe a dental studio should feel like a sanctuary — where clinical precision meets genuine human warmth, and where no patient ever feels judged.
+          </blockquote>
+          <p class="philosophy-bio">
+            Founded by Dr. Elena Vance following her advanced fellowship at the Pankey Institute, Meridian Dental Studio was created as an antidote to cold, rushed dental factories. Every appointment is allocated double the standard industry time to ensure thoughtful listening and unhurried care.
+          </p>
+
+          <div class="practitioner-sig">
+            <div>
+              <div class="sig-name">Dr. Elena Vance, DDS</div>
+              <div class="sig-title">Founder & Lead Practitioner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sensory & Anxiety Comfort Protocol Section -->
+    <section class="section-padding comfort-section" id="comfort">
+      <div class="container comfort-grid">
+        <div class="reveal-up">
+          <div class="eyebrow">The Comfort Protocol</div>
+          <h2 class="heading-lg">Tailored for your complete tranquility.</h2>
+          <p class="lead-text" style="margin-top: 1rem;">
+            Select how you would like to experience your visit. Every sensory element is customizable before you step through our doors.
+          </p>
+
+          <div class="comfort-tabs">
+            <button class="comfort-tab-btn active" onclick="setComfortTab(0, this)">
+              <svg class="comfort-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+              <div>
+                <div class="comfort-tab-title">Acoustic Isolation</div>
+                <div class="comfort-tab-desc">Over-ear noise-canceling headphones paired with curated ambient music or streaming video.</div>
+              </div>
+            </button>
+
+            <button class="comfort-tab-btn" onclick="setComfortTab(1, this)">
+              <svg class="comfort-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              <div>
+                <div class="comfort-tab-title">Calming Aromatherapy</div>
+                <div class="comfort-tab-desc">Natural organic lavender, white tea, and bergamot diffusion in private treatment suites.</div>
+              </div>
+            </button>
+
+            <button class="comfort-tab-btn" onclick="setComfortTab(2, this)">
+              <svg class="comfort-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+              <div>
+                <div class="comfort-tab-title">Gentle Pacing & Sedation</div>
+                <div class="comfort-tab-desc">Patient-controlled hand signals, nitrous oxide comfort, and clear step-by-step explanations.</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="comfort-visual-card reveal-up" style="animation-delay: 200ms;">
+          <img src="images/comfort.jpg" alt="Meridian Sensory Lounge" class="comfort-visual-img" id="comfortImg">
+          <div class="comfort-visual-caption">
+            <h4 id="comfortCaptionTitle" style="font-family: var(--font-serif); font-size: 1.25rem; font-weight: 400;">Acoustic Isolation Suite</h4>
+            <p id="comfortCaptionDesc" style="font-size: 0.85rem; opacity: 0.9; margin-top: 0.25rem;">Experience complete detachment from clinical sounds with our wireless noise-canceling system.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Stories & Testimonials -->
+    <section class="section-padding" id="stories" style="background-color: var(--bg-surface);">
+      <div class="container">
+        <div class="stories-header reveal-up">
+          <div class="eyebrow">Patient Stories</div>
+          <h2 class="heading-lg">Words from those who trusted us.</h2>
+        </div>
+
+        <div class="stories-grid">
+          <div class="story-card reveal-up">
+            <div>
+              <div class="story-stars">★ ★ ★ ★ ★</div>
+              <p class="story-quote">
+                “I hadn't seen a dentist in 8 years due to severe phobia. Dr. Vance listened to me for 30 minutes before even looking at my teeth. Completely changed my perspective.”
+              </p>
+            </div>
+            <div class="story-meta">
+              <span class="story-author">Julian M.</span>
+              <span class="story-tag">Anxiety Protocol</span>
+            </div>
+          </div>
+
+          <div class="story-card reveal-up" style="animation-delay: 150ms;">
+            <div>
+              <div class="story-stars">★ ★ ★ ★ ★</div>
+              <p class="story-quote">
+                “The porcelain veneers Dr. Vance designed are incredible. People keep telling me I look refreshed, but no one can tell I had dental work done. Pure subtle artistry.”
+              </p>
+            </div>
+            <div class="story-meta">
+              <span class="story-author">Clara R.</span>
+              <span class="story-tag">Cosmetic Veneers</span>
+            </div>
+          </div>
+
+          <div class="story-card reveal-up" style="animation-delay: 300ms;">
+            <div>
+              <div class="story-stars">★ ★ ★ ★ ★</div>
+              <p class="story-quote">
+                “The studio feels like a 5-star hotel lounge. Air-polishing was completely painless. Booking was effortless and the staff treats you with genuine respect.”
+              </p>
+            </div>
+            <div class="story-meta">
+              <span class="story-author">Marcus T.</span>
+              <span class="story-tag">Preventive Care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Appointment Booking Section -->
+    <section class="section-padding booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info reveal-up">
+          <div class="eyebrow">Schedule Your Visit</div>
+          <h2 class="heading-lg">Your sanctuary experience begins here.</h2>
+          <p class="lead-text" style="margin-top: 1rem;">
+            Complete our brief reservation request below. We limit daily appointments to ensure every patient receives undivided attention.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <div class="info-title">Studio Location</div>
+                <div class="info-text">450 Sutter Street, Suite 1800, San Francisco, CA 94108</div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <div class="info-title">Studio Hours</div>
+                <div class="info-text">Mon – Thu: 8:00 AM – 5:00 PM | Fri: 8:00 AM – 2:00 PM</div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <div class="info-title">Direct Concierge</div>
+                <div class="info-text">concierge@meridiandental.com | (800) 555-0192</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Booking Form Card -->
+        <div class="booking-form-card reveal-up" style="animation-delay: 200ms;">
+          <!-- Progress Indicator -->
+          <div class="form-step-indicator" id="stepIndicator">
+            <div class="step-node active" id="node1">1</div>
+            <div class="step-node" id="node2">2</div>
+            <div class="step-node" id="node3">3</div>
+          </div>
+
+          <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+            <!-- Step 1: Treatment Selection -->
+            <div class="form-step active" id="step1">
+              <h3 style="font-family: var(--font-serif); font-size: 1.4rem; margin-bottom: 0.5rem;">Select Treatment Focus</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.75rem;">Choose the primary service you are interested in.</p>
+
+              <div class="radio-tiles">
+                <label class="radio-tile-label">
+                  <input type="radio" name="treatmentType" value="Preventive Care" class="radio-tile-input" checked>
+                  <div class="radio-tile-box">
+                    <div class="radio-tile-title">Preventive</div>
+                    <div class="radio-tile-desc">Cleaning & Diagnostic</div>
+                  </div>
+                </label>
+
+                <label class="radio-tile-label">
+                  <input type="radio" name="treatmentType" value="Cosmetic Consultation" class="radio-tile-input">
+                  <div class="radio-tile-box">
+                    <div class="radio-tile-title">Cosmetic</div>
+                    <div class="radio-tile-desc">Veneers & Whitening</div>
+                  </div>
+                </label>
+
+                <label class="radio-tile-label">
+                  <input type="radio" name="treatmentType" value="Restorative Care" class="radio-tile-input">
+                  <div class="radio-tile-box">
+                    <div class="radio-tile-title">Restorative</div>
+                    <div class="radio-tile-desc">Crowns & Implants</div>
+                  </div>
+                </label>
+
+                <label class="radio-tile-label">
+                  <input type="radio" name="treatmentType" value="Anxiety Consultation" class="radio-tile-input">
+                  <div class="radio-tile-box">
+                    <div class="radio-tile-title">Anxiety Care</div>
+                    <div class="radio-tile-desc">Judgment-Free Intake</div>
+                  </div>
+                </label>
+              </div>
+
+              <div class="form-nav-buttons">
+                <div></div>
+                <button type="button" class="btn btn-gold" onclick="goToStep(2)">Next Step &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Step 2: Date & Time -->
+            <div class="form-step" id="step2">
+              <h3 style="font-family: var(--font-serif); font-size: 1.4rem; margin-bottom: 0.5rem;">Preferred Schedule</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">Select your ideal date and time window.</p>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingDate">Preferred Date</label>
+                <input type="date" id="bookingDate" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="bookingTime">Preferred Time Slot</label>
+                <select id="bookingTime" class="form-control" required>
+                  <option value="Morning (8:00 AM - 11:30 AM)">Morning (8:00 AM – 11:30 AM)</option>
+                  <option value="Midday (11:30 AM - 2:00 PM)">Midday (11:30 AM – 2:00 PM)</option>
+                  <option value="Afternoon (2:00 PM - 5:00 PM)">Afternoon (2:00 PM – 5:00 PM)</option>
+                </select>
+              </div>
+
+              <div class="form-nav-buttons">
+                <button type="button" class="btn btn-outline" onclick="goToStep(1)">&larr; Back</button>
+                <button type="button" class="btn btn-gold" onclick="goToStep(3)">Final Details &rarr;</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Patient Details & Comfort Preferences -->
+            <div class="form-step" id="step3">
+              <h3 style="font-family: var(--font-serif); font-size: 1.4rem; margin-bottom: 0.5rem;">Patient Details</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">Provide your contact information and sensory preferences.</p>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="patientName">Full Name</label>
+                  <input type="text" id="patientName" class="form-control" placeholder="e.g. Eleanor Vance" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="patientPhone">Phone Number</label>
+                  <input type="tel" id="patientPhone" class="form-control" placeholder="(415) 555-0199" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="patientEmail">Email Address</label>
+                <input type="email" id="patientEmail" class="form-control" placeholder="eleanor@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="comfortRequest">Sensory / Anxiety Comfort Preferences (Optional)</label>
+                <input type="text" id="comfortRequest" class="form-control" placeholder="e.g. Noise-canceling headphones, high dental phobia, gentle pacing">
+              </div>
+
+              <div class="form-nav-buttons">
+                <button type="button" class="btn btn-outline" onclick="goToStep(2)">&larr; Back</button>
+                <button type="submit" class="btn btn-gold" id="submitBookingBtn">Confirm Reservation</button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Interactive Success Confirmation State -->
+          <div class="booking-success-card" id="bookingSuccess">
+            <div class="success-icon-wrap">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--text-ink);">Reservation Confirmed</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.5rem;">
+              Thank you, <strong id="confirmedName">Patient</strong>. Your private consultation request has been received by Dr. Vance's concierge team.
+            </p>
+            <div class="success-code-badge" id="confirmedCode">MDS-84920</div>
+            <p style="font-size: 0.825rem; color: var(--text-light); max-width: 360px; margin: 0 auto 1.5rem auto;">
+              We have dispatched a calendar invitation and introductory comfort questionnaire to <span id="confirmedEmail" style="color: var(--text-ink); font-weight: 500;">your email</span>.
+            </p>
+            <button class="btn btn-outline" onclick="resetBookingForm()">Schedule Another Appointment</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-title">Meridian Dental Studio</div>
+          <p class="footer-brand-desc">
+            Restoring oral health through biomimetic dentistry, quiet luxury, and empathetic care in San Francisco.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-links">
+            <li><a href="#services" class="footer-link">Pillars of Care</a></li>
+            <li><a href="#philosophy" class="footer-link">Dr. Elena Vance</a></li>
+            <li><a href="#comfort" class="footer-link">Comfort Protocol</a></li>
+            <li><a href="#stories" class="footer-link">Patient Stories</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Treatments</div>
+          <ul class="footer-links">
+            <li><a href="#services" class="footer-link">Preventive Airflow®</a></li>
+            <li><a href="#services" class="footer-link">Porcelain Veneers</a></li>
+            <li><a href="#services" class="footer-link">Biomimetic Restorations</a></li>
+            <li><a href="#services" class="footer-link">Sedation & Anxiety Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Studio Location</div>
+          <p style="font-size: 0.85rem; color: #B4C0B8; line-height: 1.6; margin-bottom: 1rem;">
+            450 Sutter Street, Suite 1800<br>San Francisco, CA 94108
+          </p>
+          <p style="font-size: 0.85rem; color: var(--accent-gold); font-weight: 500;">
+            (800) 555-0192
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Meridian Dental Studio LLC. All rights reserved.</div>
+        <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+          <span>Return to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
